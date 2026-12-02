@@ -40,4 +40,3 @@ Place `dataset.xlsx` next to the script (or in the working directory) and run:
 python green_campus_analysis.py
 ```
 
-nd email, or a link to the institutional page.]
