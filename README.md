@@ -6,16 +6,6 @@ from the survey workbook.
 
 
 
----
-
-## Repository contents
-
-| File | Description |
-|---|---|
-| `green_campus_analysis.py` | Full analysis pipeline (single script) |
-| `dataset.xlsx` | Survey data, see [Data](#data) |
-| `README.md` | This file |
-| `LICENSE` | [add a licence, e.g. MIT for code and CC BY 4.0 for data] |
 
 ## Data
 
